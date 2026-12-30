@@ -1,0 +1,6 @@
+/code/tb_transport
+/runs/
+/figures/
+__pycache__/
+*.mod
+*.log
